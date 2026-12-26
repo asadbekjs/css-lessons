@@ -12,3 +12,19 @@ h1 {
   font-size: 24px;
   color: yellow;
 }
+.text-bold {
+  font-weight: bold;
+}
+.text-center {
+  text-align: center;
+}
+.text-red {
+  color: red;
+}
+a {
+  font-size: 24px;
+}
+/* Combined(qo'shma) => tag selector + class selector */
+a.active {
+  color: yellowgreen;
+}
